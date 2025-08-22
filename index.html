@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Project</title>
+</head>
+
+<body style="background-color: antiquewhite;">
+    <h2>The JavaScript String() Method</h2>
+    <p>Converting a number into string:</p>
+    <p id="number_result" style="background-color: brown;"></p>
+    <p id="string_result" style="background-color: aqua;"></p>
+
+    <h2 style="background-color: blueviolet;">JavaScript Error Handling</h2>
+    <p id="error_message" style="background-color: lightcoral;">No Error Yet</p>
+
+    <h2 style="background-color: brown;">JavaScript Arrow Function</h2>
+    <p>This example shows an arrow function with a parameter.</p>
+    <p id="arrow_result"></p>
+
+    <button onclick="runCode()">Run Code</button>
+
+    <script>
+        function runCode() {
+            // Example 1: String() Method
+            var x = 999;
+            var y = 90;
+            document.getElementById("number_result").innerHTML = "Number Addition: " + (x + y);
+            document.getElementById("string_result").innerHTML = "String Concatenation: " + (String(x) + String(y));
+
+            // Example 2: Error Handling with try...catch
+            try {
+                // Intentionally calling an undefined function to create an error
+                addalert("Lamborghini");
+            } catch (err) {
+                document.getElementById("error_message").innerHTML = " Error: " + err.message;
+            }
+
+            // Example 3: Arrow Function
+            var add = (a, b) => a + b;
+            document.getElementById("arrow_result").innerHTML = "Arrow Function Result: " + add(5, 9);
+        }
+    </script>
+</body>
+
+</html>
